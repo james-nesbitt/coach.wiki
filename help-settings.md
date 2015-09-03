@@ -1,9 +1,15 @@
-## project architecture
+# project architecture
 
-### .coach folder
+## .coach folder
 
-#### .coach/conf.yml
+### .coach/conf.yml
 
-#### .coach/nodes.yml
+### .coach/nodes.yml
 
-#### .coach/secrets/secrets.yml
+### .coach/secrets/secrets.yml
+
+## ~/.coach folder
+
+### ~/.coach/secrets/secrets.yml
+
+### ~/.coach/templates folder
