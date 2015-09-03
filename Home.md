@@ -1,4 +1,5 @@
 Welcome to the coach wiki!
 
-[Getting started](gettingstarted)
-[TODO](todo)
+1. [Getting started](gettingstarted)
+
+2. [TODO](todo)
