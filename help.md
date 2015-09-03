@@ -1,12 +1,5 @@
 
 
-## CLI Syntax
-
-### Output
-
-### Verbosity
-
-### targets
 
 ## Operations
 
