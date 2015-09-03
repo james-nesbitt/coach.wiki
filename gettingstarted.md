@@ -50,7 +50,7 @@ Each node has it's own YAML map in the nodes.yml file.
 
 ## Node settings
 
-An example node in the nodes.yml file looks like this:
+A simple example of a volume node in the nodes.yml file looks like this:
 
 		# Source volume container
 		source:
@@ -60,5 +60,63 @@ An example node in the nodes.yml file looks like this:
 			Host:
 				Binds:
 					- app/source:/app/source
+
+A complex scaled service node example:
+
+
+		www:
+			Type: service
+
+			Instances: scale 3 6
+
+			Config:
+				Image: jamesnesbitt/wunder-nginx
+				RestartPolicy: on-failure
+
+				Hostname: "%PROJECT_%INSTANCE"
+				Domainname: "%CONTAINER_DOMAIN"
+				Env:
+					- "DNSDOCK_ALIAS=%INSTANCE.%PROJECT.%CONTAINER_DOMAIN"
+
+				ExposedPorts:
+					80/tcp: {}
+					443/tcp: {}
+
+			Host:
+				Links:
+					- fpm:fpm.app
+				VolumesFrom:
+					- files
+					- source
+
+A more complex example of a volume node looks like this:
+
+
+		shell:
+			Type: command
+
+			Config:
+				Image: jamesnesbitt/wunder-developer
+				Tty: true
+				Env:
+					- "PLATFORMSH_CLI_API_TOKEN=%PLATFORMSH_CLI_API_TOKEN"
+					- "BLACKFIRE_SERVER_ID=%BLACKFIRE_SERVER_ID"
+					- "BLACKFIRE_SERVER_TOKEN=%BLACKFIRE_SERVER_TOKEN"
+
+			Host:
+				Binds:
+					- ~/.ssh:/app/.ssh                    # use the host ssh keys
+					- .coach/drush:/app/.drush           # drush aliases and caching are kept in .coach/.drush
+					- .coach/platformsh:/app/.platformsh # drush aliases and caching are kept in .coach/.drush
+					- app/source:/app/source              # keep the source folder as well so that we can do drush make
+				Links:
+					- db:db.app
+					- redis:redis.app
+					- elasticsearch:elasticsearch.app
+					- blackfire:blackfire.app
+				VolumesFrom:
+					- source                              # get the webroot from the source container
+					- files                               # get files from the files container
+
 
 ## Tokens and secrets
