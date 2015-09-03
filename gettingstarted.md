@@ -37,5 +37,45 @@ You can stop the project containers using:
 
 ## What to use for nodes
 
+In coach, each node describes a scalable or named set of docker containers based off of a single image, and using nearly-identical docker settings.
+
+Each node has it's own YAML map in the nodes.yml file.
+
+## There are four types of nodes:
+
+1. build: only used to build an image that might be shared across other nodes;
+2. volume: only provides volumes which other nodes might use (standard docker practice);
+3. service: a full docker container that is expected to run in the background;
+4. command: a full docker container that is expected to run in the foreground and terminate.
+
+## Node settings
+
+A typical node settings in the nodes.yml file looks like this:
+
+		# Source volume container
+		source:
+			Type: volume
+			Build: /docker/source
+
+			Host:
+				Binds:
+					- app/www:/app/www          # host based webroots folder (needs /active subroot for nginx conf)
+					- app/source:/app/source    # host based source, as www may softlink into it during dev
+
+		# Database service
+		db:
+			Type: service
+			Build: /docker/db          # DB has a docker build so that we can create databases and set custom passwords.
+
+			Config:
+				RestartPolicy: on-failure
+				OpenStdin: true
+
+				ExposedPorts:
+					3306/tcp: {}
+
+			Host:
+				VolumesFrom:
+					- files                     # I am not sure if this is needed
 
 ## Tokens and secrets
