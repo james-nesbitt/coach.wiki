@@ -1,5 +1,3 @@
-# Coach Help
-
 ## project architecture
 
 ### .coach folder
