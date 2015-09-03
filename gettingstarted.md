@@ -41,14 +41,14 @@ In coach, each node describes a scalable or named set of docker containers based
 
 Each node has it's own YAML map in the nodes.yml file.
 
-## There are four types of nodes:
+### There are four types of nodes:
 
 1. build: only used to build an image that might be shared across other nodes;
 2. volume: only provides volumes which other nodes might use (standard docker practice);
 3. service: a full docker container that is expected to run in the background;
 4. command: a full docker container that is expected to run in the foreground and terminate.
 
-## Node settings
+### Node settings
 
 A simple example of a volume node in the nodes.yml file looks like this:
 
