@@ -1,9 +1,9 @@
-## CLI Syntax
+## project architecture
 
-### Output
+### .coach folder
 
-### Verbosity
+#### .coach/conf.yml
 
-### targets
+#### .coach/nodes.yml
 
-
+#### .coach/secrets/secrets.yml
