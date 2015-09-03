@@ -89,7 +89,7 @@ A complex scaled service node example:
 					- files
 					- source
 
-A more complex example of a volume node looks like this:
+A more complex example of a command node:
 
 
 		shell:
