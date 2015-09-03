@@ -16,6 +16,8 @@
 
 ### Verbosity
 
+### targets
+
 ## Operations
 
 ### help
