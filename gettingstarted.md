@@ -128,3 +128,14 @@ The following use cases are common:
 - put a secret ID into the .coach/secrets/secrets.yml file, and refer to it in a node: Config: Env to make it available in a container as an environment variable.
 - put a user token into ~/.coach/secrets/secrets.yml, so that a single setting can be used across all projects for all containers that use a single external service (like blackfire.)
 - Configure a container hostname to refer to the name of the project, or the instance
+
+### Conf tokens
+
+A common place to put tokens is into the .coach/conf.yml file in the Tokens: list.  This makes the tokens available in any further load.
+
+### Secrets
+
+Secrets are tokens that are loaded from files that can easily be excluded from any versioned source repository.  There are two locations for secret tokens:
+
+- ~/.coach/secrets/secrets.yml : user specific projects
+- .coach/secrets/secrets.yml : project specific secrets
