@@ -16,16 +16,22 @@ The init operation has three modes:
 
 ## Getting a project up and running
 
+### Preparing an initialized project 
+
 Once a project has been initialized, you should customize the following files to meet your needs:
 
 .coach/conf.yml: general settings for the project
 .coach/nodes.yml: A list of nodes used for the project
+
+### Building and Pulling project nodes
 
 Once the settings meet your needs, you can get all of your docker containers and images ready using the following sequence of commands:
 
     $/> coach build
     $/> coach pull
     $/> coach create
+
+### Running and stopping project containers
 
 At this point, you can start your docker container set using:
 
