@@ -4,4 +4,4 @@
 
 ### Verbosity
 
-### targets
+### Targets
