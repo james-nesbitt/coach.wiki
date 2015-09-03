@@ -112,9 +112,9 @@ A more complex example of a command node:
 			Host:
 				Binds:
 					- ~/.ssh:/app/.ssh                    # use the host ssh keys
-					- .coach/drush:/app/.drush           # drush aliases and caching are kept in .coach/.drush
-					- .coach/platformsh:/app/.platformsh # drush aliases and caching are kept in .coach/.drush
-					- app/source:/app/source              # keep the source folder as well so that we can do drush make
+					- .coach/drush:/app/.drush            # drush settings and cache
+					- .coach/platformsh:/app/.platformsh  # platformsh settings and session
+					- app/source:/app/source              # keep the source folder as well so that we can do drush make and platform build
 				Links:
 					- db:db.app
 					- redis:redis.app
