@@ -1,3 +1,6 @@
 # COACH ToDo List
 
-1. Add a help operation, and append the operation interface to include a help() method
+1. Improve the Documentation:
+  a. Add help topic information for each operation
+  b. Update the README.md with initial instructions
+
