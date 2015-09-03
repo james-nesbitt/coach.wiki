@@ -120,3 +120,11 @@ A more complex example of a command node:
 
 
 ## Tokens and secrets
+
+Tokens are key-value pairs that can be used for substitution in configurations, to allow centralized configurations, instance based settings, and secret configurations to be used in a variable like syntax.
+
+The following use cases are common:
+
+- put a secret ID into the .coach/secrets/secrets.yml file, and refer to it in a node: Config: Env to make it available in a container as an environment variable.
+- put a user token into ~/.coach/secrets/secrets.yml, so that a single setting can be used across all projects for all containers that use a single external service (like blackfire.)
+- Configure a container hostname to refer to the name of the project, or the instance
