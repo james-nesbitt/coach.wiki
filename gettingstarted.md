@@ -50,7 +50,7 @@ Each node has it's own YAML map in the nodes.yml file.
 
 ## Node settings
 
-A typical node settings in the nodes.yml file looks like this:
+An example node in the nodes.yml file looks like this:
 
 		# Source volume container
 		source:
@@ -59,23 +59,6 @@ A typical node settings in the nodes.yml file looks like this:
 
 			Host:
 				Binds:
-					- app/www:/app/www          # host based webroots folder (needs /active subroot for nginx conf)
-					- app/source:/app/source    # host based source, as www may softlink into it during dev
-
-		# Database service
-		db:
-			Type: service
-			Build: /docker/db          # DB has a docker build so that we can create databases and set custom passwords.
-
-			Config:
-				RestartPolicy: on-failure
-				OpenStdin: true
-
-				ExposedPorts:
-					3306/tcp: {}
-
-			Host:
-				VolumesFrom:
-					- files                     # I am not sure if this is needed
+					- app/source:/app/source
 
 ## Tokens and secrets
