@@ -11,9 +11,11 @@ The init operation has three modes:
 
 ### Example usage:
 
-1. Default init
+1. Default init:
+
 
     $/> coach init
+
 
 ## Getting a project up and running
 
