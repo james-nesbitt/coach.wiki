@@ -1,26 +1,26 @@
 
 
 
-## Operations
+# Operations
 
-### help
+## help
 
-### init
+## init
 
-### info
+## info
 
-### build
+## build
 
-### pull
+## pull
 
-### start 
+## start 
 
-### pause
+## pause
 
-### unpause
+## unpause
 
-### stop
+## stop
 
-### remove
+## remove
 
-### destroy
+## destroy
