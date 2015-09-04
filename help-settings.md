@@ -29,6 +29,9 @@ If a ~/.coach folder exists, it can be used to provide settings and tokens that 
 
 ### ~/.coach/secrets/secrets.yml
 
+A user level secrets file functions that same as the project secrets file, but keeps secrets across all projects for a user.
+The user secrets files is parsed before the project file, so project secrets take precendence over user secrets.
+
 ### ~/.coach/templates folder
 
 If a templates folder exists, it can container subfolders that can be used as init templates using the syntax:
