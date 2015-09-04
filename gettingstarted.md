@@ -13,7 +13,9 @@ The init operation has three modes:
 
 1. Default init:
 
-    $/> coach build
+The default init operation puts a local .coach folder into the current directory, and populates it with some default settings.  A user is expected to override the default settings, but these settings should produce a working container set if used directly (although the container and image names may conflict on your system.)
+
+    $/> coach init
 
 ## Getting a project up and running
 
