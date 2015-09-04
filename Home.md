@@ -6,6 +6,7 @@
 3. [Project Configuration Help](help-settings)
 4. [Node settings help](help-nodes)
 5. [Operation Help](help-operations)
+6. [Developer Guide](help-developer)
 
 ## Project
 1. [TODO](todo)
