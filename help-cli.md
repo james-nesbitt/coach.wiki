@@ -18,3 +18,17 @@ An example would be:
 ### Verbosity
 
 ### Targets
+
+Targets are terms that specify which node and node instances should be targeted by the operation.
+
+The format of a target is one of the following:
+
+- @{node}[.{instance}] : a node, an optionally a particular instance of that node
+- %{node-type} : all nodes of that type
+
+Any number of targets can be added to a coach command, and a union of all target nodes/instances will be used by the operation.
+
+Note that some operations ignore node or instance targets, as they are not relevant.  For example:
+
+- the init operation currently has no need for target information (althought maybe it will be used in the future to dictate which nodes to create)
+- the create/pull/destroy operations apply at the node level only, so all instance targets are ignored, and only node targets are considered.
