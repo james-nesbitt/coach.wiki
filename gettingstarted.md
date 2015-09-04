@@ -13,9 +13,7 @@ The init operation has three modes:
 
 1. Default init:
 
-
-    $/> coach init
-
+    $/> coach build
 
 ## Getting a project up and running
 
