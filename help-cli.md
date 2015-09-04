@@ -19,8 +19,8 @@ An example would be:
 
 There are three global flags that can be used to increase verbosity:
 
-- -v : additional informational messages will be shown.
-- -vv : debug level verbosity
+- -v (--verbose) : additional informational messages will be shown.
+- -vv (--debug) : debug level verbosity
 - -vvv (--staaap) : really really really verbose
 
 ### Targets
