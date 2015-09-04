@@ -1,12 +1,27 @@
 # project architecture
 
+Coach is primarily configured by the inclusion of a .coach folder into a project.  Inside this folder are a number of configuration files that coach recognizes, and parses to read the project settings.
+
+Most of the configuration files are parsed as YAML.
+
 ## .coach folder
 
 ### .coach/conf.yml
 
+This file is a YAML file that configures project level settings such as the name of the project.
+
+- Project : project name, often used in generation of image and container names
+- Tokens : an optional map of tokens, which can be used for substitution in other configuration files.
+
 ### .coach/nodes.yml
 
+This YAML file lists a map of nodes, each node corresponding to a set of containers based on a single build/image.
+
 ### .coach/secrets/secrets.yml
+
+A map of tokens, which can also be used for substitution in further config files.  This file is kept separate so that the entire secrets folder is easily targeted for ignores in git.
+
+The purpose of this file is to centralize sensitive, or user specific information for a project, which should not be shared as a part of a project configuration.
 
 ## ~/.coach folder
 
