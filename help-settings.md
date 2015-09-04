@@ -25,6 +25,14 @@ The purpose of this file is to centralize sensitive, or user specific informatio
 
 ## ~/.coach folder
 
+If a ~/.coach folder exists, it can be used to provide settings and tokens that can be shared across all projects.
+
 ### ~/.coach/secrets/secrets.yml
 
 ### ~/.coach/templates folder
+
+If a templates folder exists, it can container subfolders that can be used as init templates using the syntax:
+
+    $/> coach init user {template}
+
+In this case, the matching template subfolder contents would be copied into the current folder in order to create a new project.
