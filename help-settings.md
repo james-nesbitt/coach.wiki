@@ -11,7 +11,7 @@ Most of the configuration files are parsed as YAML.
 This file is a YAML file that configures project level settings such as the name of the project.
 
 - Project : project name, often used in generation of image and container names
-- Tokens : an optional map of tokens, which can be used for substitution in other configuration files.
+- Tokens : an optional map of [token](https://github.com/james-nesbitt/coach/wiki/gettingstarted#tokens-and-secrets)s, which can be used for substitution in other configuration files.
 
 ### .coach/nodes.yml
 
