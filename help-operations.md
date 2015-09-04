@@ -10,6 +10,7 @@ The following list shows currently valid operations, for use with the coach cli.
 This operation is a central repository for coach core help, and can also hand off to an operation for additional help about that operation.
 
 The help operation syntax is:
+
     $/> coach help {topic} {further flags}
 
 Help handles the following core categories:
