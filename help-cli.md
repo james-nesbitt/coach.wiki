@@ -15,6 +15,21 @@ An example would be:
 
 ### Output
 
+Command output is written to the tty during execution.
+
+Messages currently look like this:
+
+    [{object}][{sub-object}].... [DEBUG] {message}
+
+Messages can include:
+
+- message : a single line informational message about what coach is doing;
+- note: A multiline message, usually used for help messages;
+- warning : an indication that a minor failure has occurred;
+- error: an indication that a significant failure has occurred;
+- debug : debugging message, only visible when verbosity is increased;
+- debugobject : debugging object information, only visible when verbosity is increased.
+
 ### Verbosity
 
 There are three global flags that can be used to increase verbosity:
