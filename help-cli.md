@@ -17,6 +17,12 @@ An example would be:
 
 ### Verbosity
 
+There are three global flags that can be used to increase verbosity:
+
+- -v : additional informational messages will be shown.
+- -vv : debug level verbosity
+- -vvv (--staaap) : really really really verbose
+
 ### Targets
 
 Targets are terms that specify which node and node instances should be targeted by the operation.
